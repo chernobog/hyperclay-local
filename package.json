@@ -171,7 +171,7 @@
     "wait-on": "^9.0.1",
     "webpack": "^5.102.1",
     "webpack-cli": "^6.0.1",
-    "wrangler": "^3.114.0"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@panphora/hyper-wire": "^0.3.0",
@@ -192,7 +192,17 @@
     "upath": "^2.0.1"
   },
   "overrides": {
-    "yauzl": "^3.4.0"
+    "undici": ">=7.24.0",
+    "tar": ">=8.0.2",
+    "cross-spawn": ">=7.0.6",
+    "follow-redirects": ">=1.15.11",
+    "brace-expansion": ">=2.0.2",
+    "minimatch": ">=10.2.4",
+    "postcss-selector-parser": ">=7.1.1",
+    "fast-uri": ">=3.1.0",
+    "@fastify/busboy": ">=3.2.2",
+    "ws": ">=8.22.3",
+    "zod": ">=4.6.6"
   },
   "hyper": {
     "kind": "app",
